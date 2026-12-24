@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+  <channel>
+    <title>Loupe macOS 稳定版更新</title>
+    <link>https://github.com/kyrianhu/loupe-releases/releases</link>
+    <item>
+      <title>Loupe 1.0.6</title>
+      <pubDate>Thu, 24 Dec 2026 13:35:17 +0000</pubDate>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description>&lt;p&gt;更换更新地址和错误报告接收地址，功能与 1.0.5 相同。&lt;/p&gt;</description>
+      <enclosure url="https://github.com/kyrianhu/loupe-releases/releases/download/release-2026-12-24/Loupe-macOS-1.0.6-arm64.zip" length="12505441" type="application/octet-stream" sparkle:version="33" sparkle:shortVersionString="1.0.6" sparkle:edSignature="7pdxvGPoU/wPG5WoVLyQjyePBHD9gSU/0wSoZpDGJ05ak1UGhh/c22O/uP4/L8OQ3J2ILAGt7vxAM2b57tVHDA==" />
+    </item>
+  </channel>
+</rss>

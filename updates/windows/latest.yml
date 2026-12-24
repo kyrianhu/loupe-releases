@@ -1,0 +1,15 @@
+{
+  "version": "0.4.9",
+  "files": [
+    {
+      "url": "https://github.com/kyrianhu/loupe-releases/releases/download/release-2026-12-24/Loupe-Setup-0.4.9.exe",
+      "sha512": "2Rw77JHwLCd8rlBPlCWsCi5PenAkylba48YyeoCGHqvp0XEuJL+inNV53nnAWaY4uDD1FQBo/XBgu1tzL8VHzQ==",
+      "size": 151392724
+    }
+  ],
+  "path": "https://github.com/kyrianhu/loupe-releases/releases/download/release-2026-12-24/Loupe-Setup-0.4.9.exe",
+  "sha512": "2Rw77JHwLCd8rlBPlCWsCi5PenAkylba48YyeoCGHqvp0XEuJL+inNV53nnAWaY4uDD1FQBo/XBgu1tzL8VHzQ==",
+  "releaseDate": "2026-12-24T13:25:25.751Z",
+  "releaseName": "Loupe Windows 0.4.9",
+  "releaseNotes": "单独打开照片和视频更快；修正记录偶尔保存失败的问题；更换更新地址和错误报告接收地址。"
+}

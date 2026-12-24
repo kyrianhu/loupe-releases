@@ -4,11 +4,11 @@
     <title>Loupe macOS 稳定版更新</title>
     <link>https://github.com/kyrianhu/loupe-releases/releases</link>
     <item>
-      <title>Loupe 1.0.6</title>
-      <pubDate>Thu, 24 Dec 2026 13:35:17 +0000</pubDate>
+      <title>Loupe 1.0.7</title>
+      <pubDate>Thu, 24 Dec 2026 15:06:14 +0000</pubDate>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description>&lt;p&gt;更换更新地址和错误报告接收地址，功能与 1.0.5 相同。&lt;/p&gt;</description>
-      <enclosure url="https://github.com/kyrianhu/loupe-releases/releases/download/release-2026-12-24/Loupe-macOS-1.0.6-arm64.zip" length="12505441" type="application/octet-stream" sparkle:version="33" sparkle:shortVersionString="1.0.6" sparkle:edSignature="7pdxvGPoU/wPG5WoVLyQjyePBHD9gSU/0wSoZpDGJ05ak1UGhh/c22O/uP4/L8OQ3J2ILAGt7vxAM2b57tVHDA==" />
+      <description>&lt;p&gt;快速滚动后更快显示当前照片，再次打开文件夹直接使用已有缩略图；写文件时退出会先提示，旋转保留访达标签；修正窄窗口和深色模式的显示问题。&lt;/p&gt;</description>
+      <enclosure url="https://github.com/kyrianhu/loupe-releases/releases/download/macos-v1.0.7/Loupe-macOS-1.0.7-arm64.zip" length="12640865" type="application/octet-stream" sparkle:version="35" sparkle:shortVersionString="1.0.7" sparkle:edSignature="1yAZVMroZ46LVbHU58PWbuStv2Fu1kxW0CgRaVJx7QJ9vk8UudY5BJHZEBtfYfZNci3jCRa7ZWAGYJXVvRvaCw==" />
     </item>
   </channel>
 </rss>

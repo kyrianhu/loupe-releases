@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "product": "Loupe",
   "channel": "stable",
-  "releaseTag": "release-2026-12-24",
-  "publishedAt": "2026-12-24T13:35:17.819166+00:00",
-  "releaseNotesURL": "https://github.com/kyrianhu/loupe-releases/releases/tag/release-2026-12-24",
+  "releaseTag": "macos-v1.0.7",
+  "publishedAt": "2026-12-24T15:06:14.639201+00:00",
+  "releaseNotesURL": "https://github.com/kyrianhu/loupe-releases/releases/tag/macos-v1.0.7",
   "automaticChecks": {
     "startupDelaySeconds": 30,
     "intervalHours": 12,
@@ -12,21 +12,21 @@
   },
   "platforms": {
     "macos": {
-      "version": "1.0.6",
-      "build": 33,
+      "version": "1.0.7",
+      "build": 35,
       "architecture": "arm64",
       "minimumOS": "14.0",
       "feedURL": "https://raw.githubusercontent.com/kyrianhu/loupe-releases/main/updates/macos/appcast.xml",
       "downloads": {
         "zip": {
-          "url": "https://github.com/kyrianhu/loupe-releases/releases/download/release-2026-12-24/Loupe-macOS-1.0.6-arm64.zip",
-          "bytes": 12505441,
-          "sha256": "dbfd683cf3573e2a606f7b0fea353dd5388cee6c0c9b3d3e996890af93875cd4"
+          "url": "https://github.com/kyrianhu/loupe-releases/releases/download/macos-v1.0.7/Loupe-macOS-1.0.7-arm64.zip",
+          "bytes": 12640865,
+          "sha256": "c51c305c821b71e73ba9cf76cfdfdd2d40a354a96b53e28a82daf05deb26e889"
         },
         "pkg": {
-          "url": "https://github.com/kyrianhu/loupe-releases/releases/download/release-2026-12-24/Loupe-macOS-1.0.6-arm64.pkg",
-          "bytes": 12020746,
-          "sha256": "b3f5b5e335841c8777a817b62465ae5a4e272e859d8190ea95820c5517a5fa86"
+          "url": "https://github.com/kyrianhu/loupe-releases/releases/download/macos-v1.0.7/Loupe-macOS-1.0.7-arm64.pkg",
+          "bytes": 12158477,
+          "sha256": "5a6f6d1612f6dd43e3600f5181cd07516b542390a710fb5c3bf57d785c3eec9b"
         }
       }
     },
